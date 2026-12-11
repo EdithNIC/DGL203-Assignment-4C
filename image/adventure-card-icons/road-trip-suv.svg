@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Sage green adventure SUV with camping gear on roof">
+<title>OutdoorZE Road Trip SUV</title>
+<g stroke="#102326" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+<!-- roof rack -->
+<path d="M178 203 L715 203 L734 221 L159 221Z" fill="#394c4c"/>
+<path d="M222 222 L234 250 M665 222 L677 250" fill="none"/>
+<!-- camping gear -->
+<rect x="226" y="132" width="258" height="75" rx="33" fill="#ee841c"/>
+<path d="M250 148 Q341 122 457 147 M258 187 Q361 199 465 181" fill="none" stroke="#ffb247" stroke-width="8"/>
+<path d="M283 133 L278 207 M415 133 L420 207" stroke="#172c31" stroke-width="18"/>
+<rect x="500" y="147" width="151" height="61" rx="14" fill="#667b56"/>
+<path d="M514 160 H637 M534 149 V205 M618 149 V205" fill="none" stroke="#344a40" stroke-width="11"/>
+<!-- chassis and vehicle silhouette -->
+<path d="M94 346 Q110 311 159 301 L206 249 Q224 232 255 232 H609 Q646 233 676 265 L739 316 L821 339 Q850 348 856 381 L861 465 Q857 487 831 489 H112 Q88 486 87 459 V383 Q87 358 94 346Z" fill="#9cb48a"/>
+<!-- upper windows -->
+<path d="M221 260 Q232 250 254 250 H405 V331 H170Z" fill="#294c58"/>
+<path d="M426 250 H605 Q627 251 650 275 L699 331 H426Z" fill="#294c58"/>
+<path d="M192 319 L238 265 H390 L342 319Z M456 264 H589 L640 318 H425Z" fill="#608e9c" stroke="none" opacity=".65"/>
+<!-- doors -->
+<path d="M411 250 V459 M172 337 L164 457 M690 338 L709 459" fill="none" stroke="#29413d" stroke-width="6"/>
+<path d="M105 352 Q145 338 180 343 M705 339 Q773 345 823 367" fill="none" stroke="#d3dfb9" stroke-width="10"/>
+<!-- body shading -->
+<path d="M104 424 Q265 442 441 431 T850 418 V461 Q849 479 825 479 H115 Q103 479 104 462Z" fill="#789674" stroke="none"/>
+<!-- bumper -->
+<path d="M95 453 H850 V483 Q830 500 804 501 H136 Q104 496 95 478Z" fill="#273a3e"/>
+<path d="M681 461 H844 V476 H681Z" fill="#586363" stroke="none"/>
+<!-- front grill -->
+<path d="M714 363 L826 374 V430 H714Z" fill="#23343b"/>
+<path d="M733 385 H814 M733 400 H814 M733 415 H814" fill="none" stroke="#53676a" stroke-width="7"/>
+<!-- headlights -->
+<path d="M819 349 L845 361 V389 L817 386Z" fill="#eaf9f7"/>
+<path d="M100 362 L133 353 V384 L98 392Z" fill="#ff9b42"/>
+<!-- door handles -->
+<path d="M332 351 H369 M498 351 H535" stroke="#203337" stroke-width="13"/>
+<!-- side mirror -->
+<path d="M664 316 Q689 307 703 325 L700 350 H668Z" fill="#20383b"/>
+<!-- wheel arches -->
+<path d="M158 481 A104 104 0 0 1 366 481 M618 481 A102 102 0 0 1 822 481" fill="none" stroke="#16292d" stroke-width="22"/>
+<!-- wheels -->
+<circle cx="263" cy="475" r="83" fill="#202b30"/>
+<circle cx="263" cy="475" r="60" fill="#465258"/>
+<circle cx="263" cy="475" r="43" fill="#a3a49a"/>
+<circle cx="263" cy="475" r="17" fill="#34454a"/>
+<circle cx="718" cy="475" r="83" fill="#202b30"/>
+<circle cx="718" cy="475" r="60" fill="#465258"/>
+<circle cx="718" cy="475" r="43" fill="#a3a49a"/>
+<circle cx="718" cy="475" r="17" fill="#34454a"/>
+<g stroke="#354349" stroke-width="14"><path d="M263 432 V450 M263 500 V519 M220 475 H239 M286 475 H305 M233 445 L247 459 M280 490 L294 504 M293 445 L279 459 M247 490 L233 504"/><path d="M718 432 V450 M718 500 V519 M675 475 H694 M741 475 H760 M688 445 L702 459 M735 490 L749 504 M748 445 L734 459 M702 490 L688 504"/></g>
+</g>
+</svg>

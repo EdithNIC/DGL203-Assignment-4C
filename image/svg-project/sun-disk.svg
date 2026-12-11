@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="celestial-bodies" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="linear-gradient" x1="-454.083" y1="1039.374" x2="-454.014" y2="1039.143" gradientTransform="translate(-271300.5435 125436.5177) rotate(88.9557) scale(264 -264)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe76a"/>
+      <stop offset=".6" stop-color="#ffd12f"/>
+      <stop offset="1" stop-color="#ff971d"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-446.585" y1="1031.064" x2="-446.585" y2="1030.834" gradientTransform="translate(-37474.5939 48407.0057) rotate(88.9557) scale(105.5475 -38)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff9e5"/>
+      <stop offset="1" stop-color="#f5dfa8"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="-453.392" y1="1036.378" x2="-453.392" y2="1036.147" gradientTransform="translate(-67865.0275 101843.0003) rotate(88.9557) scale(220.4933 -68.0455)" xlink:href="#linear-gradient-2"/>
+  </defs>
+ <g id="sun" transform="translate(-655 -20) rotate(270 827.563 589.196)">
+    <g id="sun-2" data-name="sun">
+      <circle id="sun-base" cx="827.563" cy="589.196" r="30.472" fill="url(#linear-gradient)"/>
+      <path id="sun-highlight" d="M839.854,566.807c13.708,6.793,19.314,23.413,12.52,37.121-1.243,2.508-2.859,4.813-4.792,6.837,4.742-10.091,4.783-20.482.124-31.172-1.936-4.89-4.554-9.152-7.852-12.786Z" fill="#fff4a0" isolation="isolate" opacity=".32"/>
+      <path id="sun-warm-shading" d="M817.171,563.757c-5.662,10.262-6.705,20.594-3.129,30.996,3.092,9.179,6.393,17.2,9.905,24.062-16.665-2.344-28.275-17.753-25.931-34.418,1.41-10.024,7.705-18.693,16.801-23.136l2.354,2.497Z" fill="#fba12a" isolation="isolate" opacity=".24"/>
+    </g>
+  </g>
+</svg>

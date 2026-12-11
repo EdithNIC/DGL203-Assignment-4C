@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Wilderness first aid kit</title>
+  <desc id="desc">Warm tan and forest green illustrated first aid case with a cream medical cross, bold black outlines and soft highlights.</desc>
+  <!-- Handle -->
+  <path d="M96 78V59c0-11 8-19 19-19h26c11 0 19 8 19 19v19" fill="none" stroke="#1b1b1a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108 77V59c0-4 3-7 7-7h26c4 0 7 3 7 7v18" fill="none" stroke="#a76c43" stroke-width="10" stroke-linecap="round"/>
+  <!-- Case silhouette -->
+  <rect x="30" y="73" width="196" height="143" rx="26" fill="#b98250" stroke="#1b1b1a" stroke-width="9"/>
+  <!-- Upper case panel -->
+  <path d="M35 111c0-19 12-33 31-33h124c19 0 31 14 31 33v13H35z" fill="#d4a875"/>
+  <path d="M35 123h186" stroke="#1b1b1a" stroke-width="7" stroke-linecap="round"/>
+  <!-- Case strap -->
+  <path d="M51 125v70" stroke="#8c5836" stroke-width="5" opacity=".45"/>
+  <path d="M205 125v70" stroke="#8c5836" stroke-width="5" opacity=".45"/>
+  <!-- Green patch -->
+  <rect x="82" y="104" width="92" height="92" rx="17" fill="#47745d" stroke="#1b1b1a" stroke-width="7"/>
+  <path d="M100 112h50" stroke="#86ab8c" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+  <!-- Cross -->
+  <path d="M119 119h18v22h22v18h-22v22h-18v-22H97v-18h22z" fill="#fff0d8" stroke="#1b1b1a" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Gloss and small fastener details -->
+  <path d="M55 99c4-7 11-10 20-10h23" fill="none" stroke="#f4d9b3" stroke-width="7" stroke-linecap="round"/>
+  <path d="M53 192h21" stroke="#e9bf8f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M182 192h21" stroke="#e9bf8f" stroke-width="6" stroke-linecap="round"/>
+</svg>

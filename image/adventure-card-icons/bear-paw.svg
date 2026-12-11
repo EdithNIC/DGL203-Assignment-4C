@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Bear paw</title>
+  <desc id="desc">Playful illustrated brown bear paw print with black outlines and warm highlights.</desc>
+  <g stroke="#171717" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="48" cy="91" rx="18" ry="26" transform="rotate(-23 48 91)" fill="#A96B3F"/>
+    <ellipse cx="91" cy="60" rx="19" ry="27" transform="rotate(-8 91 60)" fill="#C38A56"/>
+    <ellipse cx="145" cy="59" rx="19" ry="27" transform="rotate(8 145 59)" fill="#C38A56"/>
+    <ellipse cx="191" cy="85" rx="18" ry="26" transform="rotate(24 191 85)" fill="#A96B3F"/>
+    <path d="M126 105 C107 105 98 118 85 133 C76 143 57 151 54 174 C50 204 73 222 99 214 C113 210 119 204 128 204 C137 204 148 212 164 215 C193 220 211 201 205 174 C201 152 182 144 169 130 C155 114 145 105 126 105Z" fill="#B87947"/>
+    <path d="M86 169 C91 152 103 142 116 134" fill="none" stroke="#E2AE79" stroke-width="8"/>
+    <path d="M141 125 C157 130 164 143 172 151" fill="none" stroke="#E2AE79" stroke-width="7"/>
+    <path d="M85 64 C89 59 93 59 96 62 M140 63 C144 59 148 60 151 64" fill="none" stroke="#E2AE79" stroke-width="5"/>
+  </g>
+</svg>

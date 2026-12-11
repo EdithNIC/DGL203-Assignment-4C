@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
+  <style>
+  #road-markings {
+  animation: roadMove 0.5s linear infinite;
+}
+
+@keyframes roadMove {
+  from {
+    transform: translateX(-310px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+</style>
+<defs>
+    <clipPath id="clippath">
+      <path d="M0,881.13c310-12.541,500,15.229,770,.896,270-14.333,550-12.541,810,1.792s230-5.375,340-8.062v204.244H0v-198.87Z" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="road-surface">
+    <path d="M0,848.967c310-14.57,500,17.692,770,1.041,270-16.651,550-14.57,810,2.081s230-6.244,340-9.366v237.277H0v-231.033Z" fill="#35474a"/>
+  </g>
+  <g clip-path="url(#clippath)">
+    <g id="road-shading">
+      <path d="M0,903.526c430-10.75,780,6.271,1160-2.687s520-2.687,760,3.583v32.249H0v-33.145Z" fill="#68777a" isolation="isolate" opacity=".18"/>
+      <path d="M0,1037.001c460-14.333,780,11.646,1170-.896s520-6.271,750,4.479v39.416H0v-42.999Z" fill="#1d3034" isolation="isolate" opacity=".24"/>
+    </g>
+  </g>
+  <g id="road-markings">
+    <path d="M85,972h140c2.761,0,5,2.239,5,5h0c0,2.761-2.239,5-5,5H85c-2.761,0-5-2.239-5-5h0c0-2.761,2.239-5,5-5Z" fill="#e8dfc3"/>
+    <path d="M395,969h140c2.761,0,5,2.239,5,5h0c0,2.761-2.239,5-5,5h-140c-2.761,0-5-2.239-5-5h0c0-2.761,2.239-5,5-5Z" fill="#e8dfc3"/>
+    <path d="M705,974h140c2.761,0,5,2.239,5,5h0c0,2.761-2.239,5-5,5h-140c-2.761,0-5-2.239-5-5h0c0-2.761,2.239-5,5-5Z" fill="#e8dfc3"/>
+    <path d="M1015,970h140c2.761,0,5,2.239,5,5h0c0,2.761-2.239,5-5,5h-140c-2.761,0-5-2.239-5-5h0c0-2.761,2.239-5,5-5Z" fill="#e8dfc3"/>
+    <path d="M1325,972h140c2.761,0,5,2.239,5,5h0c0,2.761-2.239,5-5,5h-140c-2.761,0-5-2.239-5-5h0c0-2.761,2.239-5,5-5Z" fill="#e8dfc3"/>
+    <path d="M1635,975h140c2.761,0,5,2.239,5,5h0c0,2.761-2.239,5-5,5h-140c-2.761,0-5-2.239-5-5h0c0-2.761,2.239-5,5-5Z" fill="#e8dfc3"/>
+  <rect
+  x="1945"
+  y="972"
+  width="150"
+  height="10"
+  rx="5"
+  fill="#e8dfc3"
+/>
+  </g>
+</svg>

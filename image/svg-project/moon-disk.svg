@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="celestial-bodies" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <g id="moon">
+    <circle id="moon-base" cx="175.73" cy="569.622" r="30.688" fill="#f5ebcb"/>
+    <path id="moon-shadow" d="M186.573,540.775c15.932,5.782,24.159,23.385,18.377,39.316-3.101,8.545-9.832,15.275-18.377,18.377,10.638-10.025,14.116-19.845,12.48-30.892-1.228-11.866-5.524-20.254-12.48-26.801Z" fill="#d9d8c5" isolation="isolate" opacity=".55"/>
+    <g id="craters">
+      <circle cx="163.455" cy="556.324" r="5.933" fill="#d7d5c0" isolation="isolate" opacity=".65"/>
+      <circle cx="185.346" cy="553.05" r="3.478" fill="#d7d5c0" isolation="isolate" opacity=".65"/>
+      <circle cx="183.504" cy="579.237" r="7.979" fill="#d7d5c0" isolation="isolate" opacity=".52"/>
+      <circle cx="159.159" cy="578.828" r="3.683" fill="#d7d5c0" isolation="isolate" opacity=".55"/>
+      <circle cx="173.684" cy="567.576" r="2.455" fill="#d7d5c0" isolation="isolate" opacity=".45"/>
+      <circle cx="194.552" cy="567.985" r="2.046" fill="#d7d5c0" isolation="isolate" opacity=".4"/>
+    </g>
+    <g id="crater-highlights" opacity=".5">
+      <path d="M158.75,553.255c1.806-2.573,5.306-3.291,7.979-1.637-3.161-.862-6.423,1.001-7.285,4.162-.249.912-.276,1.869-.08,2.794-1.039-1.575-1.266-3.549-.614-5.319Z" fill="#fff9e7"/>
+      <path d="M176.753,574.532c2.35-3.088,6.58-4.038,10.025-2.25-4.318-.88-8.531,1.908-9.411,6.226-.214,1.051-.214,2.134,0,3.185-1.329-2.154-1.557-4.811-.614-7.16Z" fill="#fff9e7"/>
+      <path d="M156.295,577.396c.913-1.798,3.101-2.527,4.91-1.637-2.014-.281-3.875,1.123-4.157,3.138-.063.454-.041.917.065,1.363-.664-.797-.961-1.837-.818-2.864Z" fill="#fff9e7"/>
+    </g>
+  </g>
+</svg>
