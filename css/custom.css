@@ -1,0 +1,55 @@
+/* BRAND VARIABLES
+------------------------------------*/
+:root {
+  --colour-neutral: oklch(0% 0.02 75);
+  --colour-neutral-50: oklch(from var(--colour-neutral) 98% c h);
+  --colour-neutral-100: oklch(from var(--colour-neutral) 95% c h);
+  --colour-neutral-900: oklch(from var(--colour-neutral) 15% c h);
+
+  --colour-green: oklch(55% 0.09 145);
+  --colour-blue: oklch(55% 0.09 240);
+
+  --font-body: "Montserrat", sans-serif;
+  --font-heading: "Caveat", cursive;
+
+  /* Bootstrap overrides */
+  --bs-body-font-family: var(--font-body);
+  --bs-body-bg: var(--colour-neutral-50);
+  --bs-body-color: var(--colour-neutral-900);
+}
+
+/* TYPOGRAPHY
+------------------------------------*/
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}
+
+/* NAVIGATION
+------------------------------------*/
+.navbar {
+  --bs-navbar-brand-color: var(--colour-neutral-900);
+  --bs-navbar-brand-hover-color: var(--colour-green);
+  --bs-navbar-hover-color: var(--colour-green);
+  --bs-navbar-active-color: var(--colour-green);
+}
+
+.navbar-brand {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+}
+
+.navbar .nav-link.active {
+  font-weight: 600;
+}
+/* BUTTONS
+------------------------------------*/
+.btn-success {
+  --bs-btn-bg: var(--colour-green);
+  --bs-btn-border-color: var(--colour-green);
+  --bs-btn-hover-bg: var(--colour-blue);
+  --bs-btn-hover-border-color: var(--colour-blue);
+  --bs-btn-active-bg: var(--colour-blue);
+  --bs-btn-active-border-color: var(--colour-blue);
+}
