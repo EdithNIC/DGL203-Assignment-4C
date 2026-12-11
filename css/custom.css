@@ -106,3 +106,9 @@ h3 {
     linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
     url("../images/site-assets/bg-hero-animations.jpg");
 }
+/* SVG hero */
+.svg-hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("../images/site-assets/bg-svg-mountain-sunrise.jpg");
+}
