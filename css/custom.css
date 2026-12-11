@@ -53,3 +53,16 @@ h3 {
   --bs-btn-active-bg: var(--colour-blue);
   --bs-btn-active-border-color: var(--colour-blue);
 }
+/* HOMEPAGE
+------------------------------------*/
+.home {
+  background-image: url("../images/site-assets/bg-home-video-production.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.home-intro {
+  background-color: oklch(from var(--colour-neutral-100) l c h / 0.9);
+  backdrop-filter: blur(8px);
+}
