@@ -93,11 +93,11 @@ h3 {
 .resume-hero {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-    url("../images/site-assets/bg-resume-video-production.png");
+    url("../images/site-assets/bg-resume-video-production.jpg");
 }
-/* Projects hero */
+
 .projects-hero {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-    url("../images/site-assets/bg-resume-video-production.png");
+    url("../images/site-assets/bg-project-editing-office.jpg");
 }
