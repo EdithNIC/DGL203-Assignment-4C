@@ -1,11 +1,5 @@
 /* SVG ANIMATION PROJECT
 ------------------------------------*/
-/* SVG PROJECT HERO
-------------------------------------*/
-.svg-page header::before {
-  background-image: url("../images/site-assets/bg-svg-mountain-sunrise.jpg");
-  background-position: center 50%;
-}
 /* SKY DISK
 ------------------------------------*/
 .sky-disk {
