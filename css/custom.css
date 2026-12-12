@@ -38,6 +38,31 @@ h3 {
 .navbar-brand {
   font-family: var(--font-heading);
   font-size: 2rem;
+  display: inline-flex;
+  align-items: baseline;
+  white-space: nowrap;
+}
+/* Animated logo reveal */
+.logo-reveal {
+  display: inline-block;
+  overflow: hidden;
+  white-space: pre;
+  max-inline-size: 12rem;
+  animation: logoCollapse 5.5s ease-in infinite alternate;
+}
+
+@keyframes logoCollapse {
+  0%,
+  30% {
+    max-inline-size: 12rem;
+    opacity: 1;
+  }
+
+  75%,
+  100% {
+    max-inline-size: 0;
+    opacity: 0;
+  }
 }
 
 /* Navigation links */
@@ -77,6 +102,9 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
   .navbar .nav-link {
     transition: none;
+  }
+  .logo-reveal {
+    animation: none;
   }
 }
 /* BUTTONS
