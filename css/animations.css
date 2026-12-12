@@ -153,49 +153,7 @@
     opacity: 0;
   }
 }
-.cat-sprite {
-  position: absolute;
-  inset-block-end: 9.5rem;
-  inset-inline-start: 3rem;
-  inline-size: 70px;
-  block-size: 67.5px;
-  background-image: url("../images/cat-animation/cat-walk-sprite-sheet.png");
-  background-repeat: no-repeat;
-  background-size: 5880px 67.5px;
-  z-index: 2;
-  animation:
-    catWalk 8s steps(84) 2s infinite backwards,
-    catTravel 8s linear 2s infinite backwards;
-}
-@keyframes catWalk {
-  from {
-    background-position-x: 0;
-  }
 
-  to {
-    background-position-x: -5880px;
-  }
-}
-/* Cat movement */
-@keyframes catTravel {
-  0% {
-    transform: translateX(0);
-  }
-
-  35% {
-    transform: translateX(20px);
-  }
-
-  /* Pause while sitting */
-  65% {
-    transform: translateX(20px);
-  }
-
-  /* Continue walking */
-  100% {
-    transform: translateX(60px);
-  }
-}
 /* Victorian streetlight */
 .streetlight {
   position: absolute;
