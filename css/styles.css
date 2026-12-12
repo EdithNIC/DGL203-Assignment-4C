@@ -261,33 +261,35 @@ input#navToggle {
 
       transition:
         color 0.25s ease-in-out,
-        border-color 0.25s ease-in-out,
-        transform 0.25s ease-in-out;
+        border-color 0.25s ease-in-out;
 
-      &:hover,
-      &:focus-visible {
+      &:hover {
         color: var(--colour-green);
-        border-color: var(--colour-green);
-        transform: scale(1.05);
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 0.3rem;
+      }
+
+      &:focus-visible {
+        outline: 0.125rem dashed var(--colour-green);
+        outline-offset: 0.2rem;
       }
 
       &.active {
         color: var(--colour-green);
         font-weight: 700;
+        border-color: var(--colour-green);
+        text-decoration: none;
       }
     }
   }
 }
+
 /* REDUCED MOTION
 ------------------------------------*/
 @media (prefers-reduced-motion: reduce) {
   .navWrap nav a {
     transition: none;
-
-    &:hover,
-    &:focus-visible {
-      transform: none;
-    }
   }
 }
 /* Contact button hover */

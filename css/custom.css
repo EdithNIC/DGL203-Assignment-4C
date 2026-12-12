@@ -40,8 +40,44 @@ h3 {
   font-size: 2rem;
 }
 
+/* Navigation links */
+.navbar .nav-link {
+  border: 0.0625rem solid transparent;
+  border-radius: 0.25rem;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.3rem;
+
+  transition:
+    color 0.3s ease-in-out,
+    border-color 0.3s ease-in-out,
+    text-decoration-color 0.3s ease-in-out,
+    font-weight 0.3s ease-in-out;
+}
+
+/* Hover state */
+.navbar .nav-link:hover {
+  font-weight: 700;
+  text-decoration-color: currentColor;
+}
+
+/* Active page */
 .navbar .nav-link.active {
-  font-weight: 600;
+  font-weight: 700;
+  border-color: var(--colour-green);
+  text-decoration: none;
+}
+
+/* Keyboard accessibility */
+.navbar .nav-link:focus-visible {
+  outline: 0.125rem dashed var(--colour-green);
+  outline-offset: 0.2rem;
+}
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .navbar .nav-link {
+    transition: none;
+  }
 }
 /* BUTTONS
 ------------------------------------*/
