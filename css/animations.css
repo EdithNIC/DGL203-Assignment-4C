@@ -1,20 +1,6 @@
 /* ANIMATIONS PAGE
 ------------------------------------*/
 
-/* Animations page hero */
-.animations-page header::before {
-  background-image: url("../images/site-assets/bg-hero-animations.jpg");
-  background-position: center 55%;
-  background-size: cover;
-  filter: saturate(60%);
-}
-/* Wider animation showcase */
-.animations-page .project-wrapper {
-  inline-size: min(95vw, 110rem);
-  margin-inline-start: 50%;
-  transform: translateX(-50%);
-}
-
 /* ANIMATION 1: VICTORIAN VILLAGE
 ------------------------------------*/
 .cat-stage {
