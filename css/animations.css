@@ -610,9 +610,6 @@
 }
 /* Stack animation cards on smaller screens */
 @media (max-width: 67.999rem) {
-  .cat-sprite {
-    inset-inline-start: 4.7rem;
-  }
   .animations-page .project-wrapper {
     grid-template-columns: 1fr;
     justify-items: center;
@@ -624,19 +621,6 @@
   }
   .animations-page .animation-item:nth-child(2) {
     max-inline-size: 36rem;
-  }
-}
-
-/* Adjust cat position on smaller screens */
-@media (max-width: 91.25rem) {
-  .cat-sprite {
-    inset-block-end: clamp(4rem, 20cqh, 12rem);
-  }
-}
-/* Adjust cat travel on intermediate screens */
-@media (min-width: 48.01rem) and (max-width: 91.25rem) {
-  .cat-sprite {
-    inset-inline-start: 0rem;
   }
 }
 
